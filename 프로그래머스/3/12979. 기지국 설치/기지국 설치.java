@@ -21,7 +21,6 @@
  * - S는 기존 기지국의 개수이며, 정렬되어 있는 stations를 한 번만 순회한다.
  * - 각 기지국마다 상수 시간의 계산만 수행하므로 전체 시간 복잡도는 O(S)이다.
  */
-import java.util.*;
 
 class Solution {
     public int solution(int n, int[] stations, int w) {
